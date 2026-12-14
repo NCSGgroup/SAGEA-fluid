@@ -15,6 +15,11 @@ class TrackType(Enum):
     Along_Track = 0
     Cross_Track = 1
 
+class L2Version(Enum):
+    PGD0_01 = 0
+    PGD0_02 = 1
+
+
 class Scending(Enum):
     Descending = 0
     Ascending = 1
